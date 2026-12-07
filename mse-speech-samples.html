@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Speech samples | Psychiatric Interviewing Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="index.html">Psychiatric Interviewing Practice</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="before-you-start.html">Before you start</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Speech samples</h1>
+    <p>Each sample is a short, fictional exchange between an interviewer and a patient that shows one speech pattern or thought process. Some samples are normal speech.</p>
+    <ul class="tips">
+      <li>Tap or say &ldquo;Mystery sample&rdquo;, read or listen, then name what you hear.</li>
+      <li>Say &ldquo;reveal&rdquo; if you are stuck. The feedback quotes the phrases that show the pattern.</li>
+      <li>Ask for a type by name (&ldquo;Show me clanging&rdquo;) or compare two (&ldquo;Compare circumstantial and tangential&rdquo;).</li>
+    </ul>
+
+    <div id="chat"></div>
+
+    <p><small>Fictional samples for education only. Not medical advice. Don't enter real patient or personal information. In crisis? Call or text 988.</small></p>
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p>Educational simulation. Not medical advice. No physician&ndash;patient relationship is created by using this site.</p>
+      <p>Developed by Ray Ownby, MD, PhD.</p>
+    </div>
+  </footer>
+
+  <script type="text/javascript">
+  (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '6b16f2e137ba46b5bad754de' },
+          url: 'https://general-runtime.voiceflow.com',
+          voice: {
+            url: 'https://runtime-api.voiceflow.com'
+          },
+          environmentID: 'main',
+          versionVariant: 'published',
+          render: {
+            mode: 'embedded',
+            target: document.getElementById('chat')
+          }
+        });
+      }
+      v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs'; v.type = 'text/javascript'; s.parentNode.insertBefore(v, s);
+  })(document, 'script');
+  </script>
+</body>
+</html>
